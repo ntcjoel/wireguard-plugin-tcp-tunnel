@@ -1,0 +1,6 @@
+bin/
+*.tar.gz
+*.exe
+*.log
+.DS_Store
+*.bak
